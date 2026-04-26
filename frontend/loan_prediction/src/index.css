@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #080c14; color: #e2e8f0; font-family: 'DM Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.font-display { font-family: 'DM Serif Display', Georgia, serif; }
+
+@keyframes fadeUp   { from { opacity:0; transform:translateY(20px) } to { opacity:1; transform:translateY(0) } }
+@keyframes shimmer  { 0% { background-position:-200% center } 100% { background-position:200% center } }
+@keyframes spin     { to { transform:rotate(360deg) } }
+@keyframes barGrow  { from { width:0% } }
+@keyframes resultIn { from { opacity:0; transform:scale(0.97) translateY(10px) } to { opacity:1; transform:scale(1) translateY(0) } }
+@keyframes pulseDot { 0%,100% { box-shadow:0 0 0 0 rgba(74,222,128,0.4) } 50% { box-shadow:0 0 0 6px rgba(74,222,128,0) } }
+
+.animate-fadeUp    { animation: fadeUp   0.6s ease both; }
+.animate-shimmer   { animation: shimmer  1.6s ease-in-out infinite; background-size:200% 100%; }
+.animate-spin-slow { animation: spin     0.75s linear infinite; }
+.animate-barGrow   { animation: barGrow  0.9s cubic-bezier(0.16,1,0.3,1) both; }
+.animate-resultIn  { animation: resultIn 0.4s ease both; }
+.animate-pulseDot  { animation: pulseDot 2s ease-in-out infinite; }

@@ -1,0 +1,12 @@
+# Data Manipulation
+pandas
+numpy
+imbalanced-learn
+
+
+#Fast
+fastapi
+pydantic
+uvicorn
+pydantic
+python-dotenv

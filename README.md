@@ -22,16 +22,6 @@ An end-to-end Machine Learning pipeline for predicting loan approval status usin
 
 ---
 
-## 📊 Model Performance
-
-| Model | Accuracy | Precision | Recall | F1 Score |
-|------|----------|----------|--------|----------|
-| SVM (Scaled + SMOTE) | 0.8049 | 0.7961 | **0.9647** | **0.8723** |
-| XGBoost | **0.8130** | **0.8444** | 0.8941 | 0.8686 |
-| Random Forest | 0.7886 | 0.8315 | 0.8706 | 0.8506 |
-
-### ✅ Selected Model for Production:
-**XGBoost** (balanced performance with high precision and accuracy)
 
 ---
 
@@ -109,13 +99,7 @@ python -m pipeline.train
 
 ---
 
-## 🔮 Future Improvements
 
-- FastAPI deployment for real-time predictions
-- Docker containerization
-- Airflow pipeline orchestration
-- Hyperparameter tuning (Optuna)
-- Model monitoring & drift detection
 
 ---
 
@@ -127,7 +111,7 @@ Undergraduate – University of Kelaniya
 ---
 
 ## ⭐ If you found this useful, give it a star!
-🚀 Bonus (recommended)
+
 
 Create requirements.txt:
 
