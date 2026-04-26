@@ -1,0 +1,26 @@
+# Data Manipulation
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+xgboost
+imbalanced-learn
+
+# Optional: Interactive Environment
+jupyter
+
+# MLOps & Experiment Tracking
+mlflow
+
+#Fast
+fastapi
+pydantic
+uvicorn
+pydantic
+python-dotenv

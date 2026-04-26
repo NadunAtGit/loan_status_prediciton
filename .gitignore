@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+Logs/
+*.log
+
+# MLflow
+mlruns/
+
+# Data files (IMPORTANT)
+data/
+*.csv
+*.xlsx
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+
+
+# Pipeline submodule fix
+pipeline/.git
